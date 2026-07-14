@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# крупная GGUF-модель — вне git (скачать по инструкции из README)
+models/*.gguf
+# кэш признаков vera/data/features_hard_v2.npz НАМЕРЕННО отслеживается —
+# делает eval_hybrid.py/fit_model.py воспроизводимыми без 35-мин пересбора.

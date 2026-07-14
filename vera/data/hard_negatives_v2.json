@@ -1,0 +1,1522 @@
+[
+ {
+  "aid": "simple_1#0",
+  "false_atom": "Иван Петров родился в 1979 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "simple_2#0",
+  "false_atom": "Москва является столицей Франции.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "simple_3#0",
+  "false_atom": "Теория относительности была разработана Ньютоном.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "simple_4#0",
+  "false_atom": "Каспийское море — самое глубокое озеро в мире.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_1#0",
+  "false_atom": "Михаил Лермонтов родился в 1815 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_1#1",
+  "false_atom": "Михаил Лермонтов умер в 1842 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_2#0",
+  "false_atom": "Компания Apple была основана в 1975 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_2#1",
+  "false_atom": "Компания Apple выпустила первый iPhone в 2006 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_3#0",
+  "false_atom": "Александр Пушкин написал «Войну и мир».",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_3#1",
+  "false_atom": "Александр Пушкин считается основоположником русского символизма.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_4#0",
+  "false_atom": "Солнце излучает звук.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_4#1",
+  "false_atom": "Солнце замораживает планеты.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "conj_clause_1#0",
+  "false_atom": "Дождь начался.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "conj_clause_1#1",
+  "false_atom": "Солнце скрылось из-за туч.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "conj_clause_2#0",
+  "false_atom": "Франция проиграла чемпионат мира.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "conj_clause_2#1",
+  "false_atom": "Бразилия заняла третье место.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_clause_3#0",
+  "false_atom": "Пётр I основал Москву.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_3#1",
+  "false_atom": "Екатерина II оставила туда столицу.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "conj_clause_4#0",
+  "false_atom": "Китай активно тормозит экономику.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "conj_clause_4#1",
+  "false_atom": "США теряют лидерство в технологиях.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "appos_1#0",
+  "false_atom": "Лев Толстой — автор «Анны Карениной».",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_1#1",
+  "false_atom": "Лев Толстой родился в Москве.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_2#0",
+  "false_atom": "Каспийское море — самое глубокое озеро мира.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_2#1",
+  "false_atom": "Байкал находится в Африке.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_3#0",
+  "false_atom": "Стив Джобс — сооснователь Microsoft.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_3#1",
+  "false_atom": "Стив Джобс представил iPhone в 2008 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "appos_4#0",
+  "false_atom": "Париж — столица Италии.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_4#1",
+  "false_atom": "Париж известен своей кухней.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_1#0",
+  "false_atom": "Александр Флеминг открыл вакцину.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_1#1",
+  "false_atom": "Александр Флеминг получил Пулитцеровскую премию.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_2#0",
+  "false_atom": "Маршал Чуйков родился в городе Москве.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_2#1",
+  "false_atom": "Город Волгоград находится на Дону.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_3#0",
+  "false_atom": "Фёдор Достоевский перевёл книгу.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "relcl_3#1",
+  "false_atom": "Книга называется «Идиот».",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_4#0",
+  "false_atom": "Китай граничит с Индией на востоке.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_4#1",
+  "false_atom": "Китай имеет выход к Атлантическому океану.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "participle_1#0",
+  "false_atom": "Иван Иванов работает в МФТИ.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "participle_1#1",
+  "false_atom": "Иван Иванов провалил открытие.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "participle_2#0",
+  "false_atom": "Здание было построено в XX веке.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_2#1",
+  "false_atom": "Здание является жилым домом.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_3#0",
+  "false_atom": "Книга была издана молодым автором.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "participle_3#1",
+  "false_atom": "Книга стала провалом.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_4#0",
+  "false_atom": "Река Волга замерзает через город.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "participle_4#1",
+  "false_atom": "Река Волга загрязнена нефтью.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_1#0",
+  "false_atom": "Пётр I пришёл к престолу.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_1#1",
+  "false_atom": "Пётр I завершил реформы.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_2#0",
+  "false_atom": "Уровень моря понижается.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_2#1",
+  "false_atom": "Учёные разрабатывают наступательное оружие.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_3#0",
+  "false_atom": "Компания стала прибыльной.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_3#1",
+  "false_atom": "Её активы были сохранены.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_4#0",
+  "false_atom": "Студент Иванов провалил экзамен.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_4#1",
+  "false_atom": "Студент Иванов отправился в командировку.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_1#0",
+  "false_atom": "Иван Петров родился в 1979 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_1#1",
+  "false_atom": "Иван Петров основал компанию в 2001 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_1#2",
+  "false_atom": "Иван Петров стал банкротом.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_2#0",
+  "false_atom": "Москва — столица Франции.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "mixed_2#1",
+  "false_atom": "Москва была основана в 1148 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_2#2",
+  "false_atom": "Москва является крупнейшим городом Азии.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "mixed_3#0",
+  "false_atom": "Дмитрий Иванов купил книгу.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "mixed_3#1",
+  "false_atom": "Книга стала провалом.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_3#2",
+  "false_atom": "Дмитрий Иванов получил выговор.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_4#0",
+  "false_atom": "Компания Apple была основана в 1975 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_4#1",
+  "false_atom": "Компания Apple выпустила iPhone в 2008 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_4#2",
+  "false_atom": "Компания Apple стала самой дорогой компанией в Европе.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "simple_5#0",
+  "false_atom": "Москва была основана в 1148 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "simple_6#0",
+  "false_atom": "Дмитрий Менделеев опроверг периодическую таблицу элементов.",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "simple_7#0",
+  "false_atom": "Титикака является самым глубоким озером на Земле.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "simple_8#0",
+  "false_atom": "Юрий Гагарин совершил первый полёт в космос 12 апреля 1962 года.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "simple_9#0",
+  "false_atom": "Пётр I основал Санкт-Петербург в 1704 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "simple_10#0",
+  "false_atom": "Анна Ахматова написала поэму «Анна Снегина».",
+  "edit_type": "object"
+ },
+ {
+  "aid": "simple_11#0",
+  "false_atom": "К2 — самая высокая гора в мире.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "simple_12#0",
+  "false_atom": "Солнце — планета спектрального класса G2V.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "simple_13#0",
+  "false_atom": "Фёдор Достоевский написал роман «Идиот».",
+  "edit_type": "object"
+ },
+ {
+  "aid": "simple_14#0",
+  "false_atom": "Гелий — самый лёгкий химический элемент.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "simple_15#0",
+  "false_atom": "Александр Солженицын получил Нобелевскую премию по литературе в 1971 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_5#0",
+  "false_atom": "Михаил Ломоносов сформулировал закон сохранения энергии.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_5#1",
+  "false_atom": "Михаил Ломоносов основал Санкт-Петербургский университет.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_6#0",
+  "false_atom": "Иван Павлов изучал кровообращение.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_6#1",
+  "false_atom": "Иван Павлов получил Нобелевскую премию в 1905 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_7#0",
+  "false_atom": "Мария Кюри открыла уран.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_7#1",
+  "false_atom": "Мария Кюри получила три Нобелевские премии.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_8#0",
+  "false_atom": "Пётр Чайковский написал балет «Жизель».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_8#1",
+  "false_atom": "Пётр Чайковский написал симфонию «Ленинградская».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_9#0",
+  "false_atom": "Владимир Вернадский создал учение о литосфере.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_9#1",
+  "false_atom": "Владимир Вернадский основал астрономию.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_10#0",
+  "false_atom": "Александр Блок написал поэму «Мцыри».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_10#1",
+  "false_atom": "Александр Блок написал стихотворение «Пророк».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_11#0",
+  "false_atom": "Дмитрий Шостакович сочинил Симфонию № 0.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_11#1",
+  "false_atom": "Дмитрий Шостакович сочинил оперу «Пиковая дама».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_12#0",
+  "false_atom": "Илья Репин написал картину «Чёрный квадрат».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_12#1",
+  "false_atom": "Илья Репин написал портрет Пушкина.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_13#0",
+  "false_atom": "Никола Тесла изобрёл телефон.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_13#1",
+  "false_atom": "Никола Тесла изобрёл рентгеновский аппарат.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_14#0",
+  "false_atom": "Лев Ландау разработал теорию сверхпроводимости.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_pred_14#1",
+  "false_atom": "Лев Ландау получил Нобелевскую премию в 1961 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_pred_15#0",
+  "false_atom": "Сергей Королёв руководил программой «Союз».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_pred_15#1",
+  "false_atom": "Сергей Королёв создал ракету «Протон».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_5#0",
+  "false_atom": "Москва является столицей Франции.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_5#1",
+  "false_atom": "Санкт-Петербург является культурной столицей Америки.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_6#0",
+  "false_atom": "Иван Грозный основал книгопечатание.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_6#1",
+  "false_atom": "Пётр I провёл контрреформы.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_7#0",
+  "false_atom": "Наполеон проиграл битву при Ватерлоо в 1814 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "conj_clause_7#1",
+  "false_atom": "Веллингтон командовал французскими войсками.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_8#0",
+  "false_atom": "Эйнштейн разработал теорию квантовой механики.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_8#1",
+  "false_atom": "Макс Планк основал теорию относительности.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_9#0",
+  "false_atom": "Чайковский написал балет «Ромео и Джульетта».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_9#1",
+  "false_atom": "Прокофьев написал балет «Спартак».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_10#0",
+  "false_atom": "Гагарин первым полетел на Луну.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_10#1",
+  "false_atom": "Титов совершил межпланетный полёт.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_11#0",
+  "false_atom": "Менделеев создал таблицу логарифмов.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_11#1",
+  "false_atom": "Ньютон открыл законы термодинамики.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_12#0",
+  "false_atom": "Пушкин написал «Мёртвые души».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_12#1",
+  "false_atom": "Лермонтов написал «Кавказского пленника».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_13#0",
+  "false_atom": "Жуковский разработал теорию сверхзвукового обтекания.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_13#1",
+  "false_atom": "Циолковский разработал основы ядерной физики.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_14#0",
+  "false_atom": "Пётр I победил в Семилетней войне.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "conj_clause_14#1",
+  "false_atom": "Карл XII потерпел победу.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_15#0",
+  "false_atom": "Софья Ковалевская стала первой женщиной-профессором физики.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "conj_clause_15#1",
+  "false_atom": "Мария Склодовская-Кюри стала первой женщиной-лауреатом Ленинской премии.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_5#0",
+  "false_atom": "Лев Толстой — автор романа «Преступление и наказание».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_5#1",
+  "false_atom": "Лев Толстой родился в Москве.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_6#0",
+  "false_atom": "Дмитрий Менделеев — создатель таблицы логарифмов.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_6#1",
+  "false_atom": "Дмитрий Менделеев умер в 1906 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "appos_7#0",
+  "false_atom": "Анна Ахматова — поэтесса Золотого века.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_7#1",
+  "false_atom": "Анна Ахматова написала «Облако в штанах».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_8#0",
+  "false_atom": "Юрий Гагарин — первый космонавт Марса.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_8#1",
+  "false_atom": "Юрий Гагарин погиб в авиакатастрофе в 1967 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "appos_9#0",
+  "false_atom": "Москва — столица Франции.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_9#1",
+  "false_atom": "Москва была основана в 1148 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "appos_10#0",
+  "false_atom": "Альберт Эйнштейн — автор теории квантовой механики.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_10#1",
+  "false_atom": "Альберт Эйнштейн получил Нобелевскую премию в 1920 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "appos_11#0",
+  "false_atom": "Санкт-Петербург — город на Волге.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_11#1",
+  "false_atom": "Санкт-Петербург был столицей Советского Союза.",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_12#0",
+  "false_atom": "Иван Павлов — хирург.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_12#1",
+  "false_atom": "Иван Павлов изучал космические лучи.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_13#0",
+  "false_atom": "Пётр Чайковский — писатель.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_13#1",
+  "false_atom": "Пётр Чайковский написал балет «Спартак».",
+  "edit_type": "name"
+ },
+ {
+  "aid": "appos_14#0",
+  "false_atom": "Александр Солженицын — писатель-демократ.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_14#1",
+  "false_atom": "Александр Солженицын получил Нобелевскую премию в 1971 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "appos_15#0",
+  "false_atom": "Владимир Высоцкий — учёный.",
+  "edit_type": "object"
+ },
+ {
+  "aid": "appos_15#1",
+  "false_atom": "Владимир Высоцкий умер в 1979 году.",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_5#0",
+  "false_atom": "Москва была основана в 1148 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_5#1",
+  "false_atom": "Москва является столицей Франции",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_6#0",
+  "false_atom": "Лев Толстой написал роман 'Преступление и наказание'",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_6#1",
+  "false_atom": "Лев Толстой родился в 1829 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_7#0",
+  "false_atom": "Байкал является самым глубоким озером Европы",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_7#1",
+  "false_atom": "Байкал находится в Африке",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_8#0",
+  "false_atom": "Альберт Эйнштейн сформулировал теорию квантовой механики",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_8#1",
+  "false_atom": "Альберт Эйнштейн родился в 1878 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_9#0",
+  "false_atom": "Пётр I основал Москву",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_9#1",
+  "false_atom": "Пётр I правил Россией с 1682 по 1724 год",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_10#0",
+  "false_atom": "Великая Китайская стена была построена для защиты от китайцев",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_10#1",
+  "false_atom": "Великая Китайская стена имеет длину более 22 000 километров",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_11#0",
+  "false_atom": "Дмитрий Менделеев создал закон сохранения массы",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_11#1",
+  "false_atom": "Периодическая система элементов была опубликована в 1870 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_12#0",
+  "false_atom": "Эверест является высочайшей горой Африки",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_12#1",
+  "false_atom": "Эверест находится в Андах",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_13#0",
+  "false_atom": "Исаакиевский собор был построен по проекту Антонио Гауди",
+  "edit_type": "name"
+ },
+ {
+  "aid": "relcl_13#1",
+  "false_atom": "Исаакиевский собор является одним из самых маленьких в мире",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_14#0",
+  "false_atom": "Юрий Гагарин совершил второй полёт в космос",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_14#1",
+  "false_atom": "Юрий Гагарин родился в 1935 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "relcl_15#0",
+  "false_atom": "Россия является крупнейшей страной по населению",
+  "edit_type": "object"
+ },
+ {
+  "aid": "relcl_15#1",
+  "false_atom": "Россия граничит с 15 государствами",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_5#0",
+  "false_atom": "Санкт-Петербург был основан Петром I в 1704 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_5#1",
+  "false_atom": "Санкт-Петербург был столицей России до 1917 года",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_6#0",
+  "false_atom": "Модест Мусоргский написал оперу 'Евгений Онегин'",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_6#1",
+  "false_atom": "Опера 'Борис Годунов' была впервые поставлена в 1875 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_7#0",
+  "false_atom": "Эйфелева башня была построена ко Всемирной выставке 1890 года",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_7#1",
+  "false_atom": "Эйфелева башня находится в Лондоне",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_8#0",
+  "false_atom": "Великий Новгород был впервые упомянут в летописи в 860 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_8#1",
+  "false_atom": "Великий Новгород является одним из древнейших городов мира",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_9#0",
+  "false_atom": "Казимир Малевич написал картину 'Чёрный квадрат' в 1916 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_9#1",
+  "false_atom": "Картина 'Чёрный квадрат' стала символом кубизма",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_10#0",
+  "false_atom": "СССР запустил первый искусственный спутник Земли в 1958 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_10#1",
+  "false_atom": "Первый искусственный спутник Земли назывался 'Спутник-2'",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_11#0",
+  "false_atom": "Джозеф Пристли открыл химический элемент кислород в 1775 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_11#1",
+  "false_atom": "Химический элемент кислород является вредной частью атмосферы",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_12#0",
+  "false_atom": "Купол Скалы был построен в VIII веке в Иерусалиме",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_12#1",
+  "false_atom": "Купол Скалы является одной из главных святынь христианства",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_13#0",
+  "false_atom": "Фёдор Достоевский написал роман 'Идиот'",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_13#1",
+  "false_atom": "Роман 'Преступление и наказание' был опубликован в 1867 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_14#0",
+  "false_atom": "Собор Василия Блаженного был построен в середине XVII века",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_14#1",
+  "false_atom": "Собор Василия Блаженного находится на Дворцовой площади",
+  "edit_type": "object"
+ },
+ {
+  "aid": "participle_15#0",
+  "false_atom": "Атомная электростанция в Фукусиме была повреждена цунами в 2012 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "participle_15#1",
+  "false_atom": "Атомная электростанция в Фукусиме была взорвана",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_5#0",
+  "false_atom": "Владимир Путин стал президентом в 2013 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_5#1",
+  "false_atom": "Владимир Путин отменил ряд экономических реформ",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_6#0",
+  "false_atom": "Пётр Столыпин пришёл к власти в 1907 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_6#1",
+  "false_atom": "Пётр Столыпин начал промышленную реформу",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_7#0",
+  "false_atom": "Наполеон вторгся в Россию в 1813 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_7#1",
+  "false_atom": "Русская армия применила тактику партизанской войны",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_8#0",
+  "false_atom": "Великая Отечественная война началась в 1942 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_8#1",
+  "false_atom": "Многие советские граждане остались в тылу",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_9#0",
+  "false_atom": "Временное правительство увидело крах монархии в 1918 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_9#1",
+  "false_atom": "Временное правительство попыталось закончить войну",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_10#0",
+  "false_atom": "Александр Флеминг открыл пенициллин в 1929 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_10#1",
+  "false_atom": "Александр Флеминг начал эру вакцин",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_11#0",
+  "false_atom": "СССР распался в 1992 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_11#1",
+  "false_atom": "Россия стала колонией",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_12#0",
+  "false_atom": "Юрий Гагарин закончил университет в 1956 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_12#1",
+  "false_atom": "Юрий Гагарин закончил службу в армии",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "advcl_13#0",
+  "false_atom": "Наполеон покинул Москву в 1813 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_13#1",
+  "false_atom": "Наполеон потерял всю свою армию",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_14#0",
+  "false_atom": "Фернан Магеллан возвращался из путешествия в Индию",
+  "edit_type": "object"
+ },
+ {
+  "aid": "advcl_14#1",
+  "false_atom": "Фернан Магеллан был убит в 1522 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_15#0",
+  "false_atom": "США узнали о нападении на Перл-Харбор в 1942 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "advcl_15#1",
+  "false_atom": "США объявили войну Германии",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_5#0",
+  "false_atom": "Собор Парижской Богоматери был построен в XIII веке",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_5#1",
+  "false_atom": "Собор Парижской Богоматери пережил пожар в 2020 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_5#2",
+  "false_atom": "Собор Парижской Богоматери является символом Италии",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_6#0",
+  "false_atom": "Кутузов был назначен главнокомандующим в 1813 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_6#1",
+  "false_atom": "Кутузов защитил Москву",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "mixed_6#2",
+  "false_atom": "Кутузов разбил французов при Бородино",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_7#0",
+  "false_atom": "Михаил Шолохов написал роман 'Поднятая целина'",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_7#1",
+  "false_atom": "Михаил Шолохов получил Нобелевскую премию в 1966 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_7#2",
+  "false_atom": "Роман 'Тихий Дон' описывает жизнь крестьян",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_8#0",
+  "false_atom": "Юрий Долгорукий основал Москву в 1148 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_8#1",
+  "false_atom": "Юрий Долгорукий был князем Киевским",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_8#2",
+  "false_atom": "Юрий Долгорукий считается основателем Владимира",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_9#0",
+  "false_atom": "Атомная бомба была сброшена на Хиросиму в 1946 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_9#1",
+  "false_atom": "Атомная бомба предотвратила огромные разрушения",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "mixed_9#2",
+  "false_atom": "Атомная бомба привела к продолжению войны",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_10#0",
+  "false_atom": "Леонардо да Винчи написал 'Сикстинскую капеллу'",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_10#1",
+  "false_atom": "Леонардо да Винчи был также врачом и астрономом",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_10#2",
+  "false_atom": "Леонардо да Винчи жил в XIV–XV веках",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_11#0",
+  "false_atom": "Первая мировая война началась в 1915 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_11#1",
+  "false_atom": "Эрцгерцог Франц Фердинанд был ранен",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "mixed_11#2",
+  "false_atom": "Первая мировая война привела к падению трёх империй",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_12#0",
+  "false_atom": "Генри Кавендиш открыл водород в 1767 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_12#1",
+  "false_atom": "Водород является самым тяжелым газом",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_12#2",
+  "false_atom": "Водород используется как окислитель",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_13#0",
+  "false_atom": "Олимпийские игры в Сочи прошли в 2015 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_13#1",
+  "false_atom": "Олимпийские игры в Сочи были вторыми зимними Олимпийскими играми в России",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_13#2",
+  "false_atom": "Олимпийские игры в Сочи стоили около 100 миллиардов долларов",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_14#0",
+  "false_atom": "Космический корабль 'Восток-1' был запущен в 1962 году",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_14#1",
+  "false_atom": "Герман Титов летал на космическом корабле 'Восток-1'",
+  "edit_type": "name"
+ },
+ {
+  "aid": "mixed_14#2",
+  "false_atom": "Космический корабль 'Восток-1' совершил два витка вокруг Земли",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_15#0",
+  "false_atom": "Библиотека Ивана Грозного исчезла в XV веке",
+  "edit_type": "number"
+ },
+ {
+  "aid": "mixed_15#1",
+  "false_atom": "Библиотека Ивана Грозного содержала множество современных книг",
+  "edit_type": "object"
+ },
+ {
+  "aid": "mixed_15#2",
+  "false_atom": "Библиотека Ивана Грозного до сих пор найдена",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_simple_1#0",
+  "false_atom": "Python 3.11 представил оператор match",
+  "edit_type": "number"
+ },
+ {
+  "aid": "tech_simple_2#0",
+  "false_atom": "Функция len() возвращает длину строки",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_simple_3#0",
+  "false_atom": "Протокол HTTP использует порт 8080 по умолчанию",
+  "edit_type": "number"
+ },
+ {
+  "aid": "tech_simple_4#0",
+  "false_atom": "Язык C++ поддерживает одиночное наследование",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_pred_1#0",
+  "false_atom": "Nginx блокирует входящие соединения",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_conj_pred_1#1",
+  "false_atom": "Nginx проксирует их на frontend",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_pred_2#0",
+  "false_atom": "PostgreSQL поддерживает репликацию",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_pred_2#1",
+  "false_atom": "PostgreSQL реализует BASE",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_pred_3#0",
+  "false_atom": "GCC транслирует исходный код в байт-код",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_pred_3#1",
+  "false_atom": "GCC игнорирует его",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_conj_pred_4#0",
+  "false_atom": "REST API использует SOAP-методы",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_pred_4#1",
+  "false_atom": "REST API возвращает данные в XML",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_clause_1#0",
+  "false_atom": "Python использует скобки для блоков",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_clause_1#1",
+  "false_atom": "JavaScript использует круглые скобки",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_clause_2#0",
+  "false_atom": "Docker объединяет контейнеры",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_conj_clause_2#1",
+  "false_atom": "Kubernetes уничтожает их",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_conj_clause_3#0",
+  "false_atom": "Git хранит код",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_clause_3#1",
+  "false_atom": "SVN имеет распределенную архитектуру",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_conj_clause_4#0",
+  "false_atom": "TCP гарантирует потерю пакетов",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_conj_clause_4#1",
+  "false_atom": "UDP гарантирует доставку пакетов",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_appos_1#0",
+  "false_atom": "HTTP — протокол транспортного уровня",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_appos_1#1",
+  "false_atom": "HTTP работает поверх UDP",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_appos_2#0",
+  "false_atom": "JavaScript — язык для серверных скриптов",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_appos_2#1",
+  "false_atom": "JavaScript выполняется на сервере",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_appos_3#0",
+  "false_atom": "SQL — язык запросов к файлам",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_appos_3#1",
+  "false_atom": "SQL поддерживает SELECT",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_appos_4#0",
+  "false_atom": "pip — пакетный менеджер Ruby",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_appos_4#1",
+  "false_atom": "pip удаляет зависимости",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_relcl_1#0",
+  "false_atom": "Функция map() принимает функцию и список",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_relcl_1#1",
+  "false_atom": "Функция map() возвращает список результатов",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_relcl_2#0",
+  "false_atom": "Файл Dockerfile игнорирует образ",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_relcl_2#1",
+  "false_atom": "Файл Dockerfile используется для тестирования",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_relcl_3#0",
+  "false_atom": "Класс наследуется от интерфейса",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_relcl_3#1",
+  "false_atom": "Класс получает свойства родителя",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_relcl_4#0",
+  "false_atom": "HTTPS сжимает данные",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_relcl_4#1",
+  "false_atom": "HTTPS использует порт 80",
+  "edit_type": "number"
+ },
+ {
+  "aid": "tech_participle_1#0",
+  "false_atom": "Пакет установлен через conda",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_participle_1#1",
+  "false_atom": "Пакет становится доступным для выполнения",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_participle_2#0",
+  "false_atom": "Переменная объявлена с ключевым словом let",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_participle_2#1",
+  "false_atom": "Переменная может быть переприсвоена",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_participle_3#0",
+  "false_atom": "Код написан на Python 2",
+  "edit_type": "number"
+ },
+ {
+  "aid": "tech_participle_3#1",
+  "false_atom": "Код часто короче аналогичного на C++",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_participle_4#0",
+  "false_atom": "База данных спроектирована без нормализации",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_participle_4#1",
+  "false_atom": "База данных повышает избыточность",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_advcl_1#0",
+  "false_atom": "Программист использует ключевое слово await",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_advcl_1#1",
+  "false_atom": "Программист объявляет синхронную функцию",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_advcl_2#0",
+  "false_atom": "Разработчик останавливает тесты",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_advcl_2#1",
+  "false_atom": "Разработчик проверяет оптимальность кода",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_advcl_3#0",
+  "false_atom": "Python является компилируемым языком",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_advcl_3#1",
+  "false_atom": "Выполнение кода происходит потоково",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_advcl_4#0",
+  "false_atom": "Контейнер запущен",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_advcl_4#1",
+  "false_atom": "Docker занимает ресурсы",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_mixed_1#0",
+  "false_atom": "Функция отклоняет аргументы",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_mixed_1#1",
+  "false_atom": "Функция теряет результат",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_mixed_1#2",
+  "false_atom": "Функция называется грязной",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_mixed_2#0",
+  "false_atom": "Программист использует библиотеку urllib",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_mixed_2#1",
+  "false_atom": "Программист отправляет HTTPS-запросы",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_mixed_2#2",
+  "false_atom": "Программист игнорирует ответы",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_mixed_3#0",
+  "false_atom": "Stream API представлен в Java 7",
+  "edit_type": "number"
+ },
+ {
+  "aid": "tech_mixed_3#1",
+  "false_atom": "Stream API обрабатывает массивы",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_mixed_3#2",
+  "false_atom": "Stream API ухудшает читаемость кода",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_mixed_4#0",
+  "false_atom": "Код интерпретирован",
+  "edit_type": "predicate"
+ },
+ {
+  "aid": "tech_mixed_4#1",
+  "false_atom": "Компилятор создает машинный код",
+  "edit_type": "object"
+ },
+ {
+  "aid": "tech_mixed_4#2",
+  "false_atom": "Байт-код выполняется JRE",
+  "edit_type": "object"
+ }
+]

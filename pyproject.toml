@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vera-verifier"
+version = "0.1.0"
+description = "Лёгкий self-correction верификатор для локальной маленькой LLM: атомизация ответа + контрастивные логиты + символьная сверка сущностей"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "VERA prototype" }]
+keywords = ["llm", "hallucination", "verification", "self-correction", "llama-cpp", "nli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "spacy>=3.8,<3.9",
+    "numpy>=1.26",
+    "llama-cpp-python>=0.3",
+]
+
+[project.optional-dependencies]
+train = ["scikit-learn>=1.4"]           # только для scripts/ (обучение классификатора)
+download = ["huggingface_hub>=0.24"]    # для скачивания GGUF-модели
+
+[project.urls]
+Homepage = "https://github.com/OWNER/vera-verifier"
+
+[tool.setuptools.packages.find]
+include = ["vera*"]
+
+[tool.setuptools.package-data]
+vera = ["data/*.json"]

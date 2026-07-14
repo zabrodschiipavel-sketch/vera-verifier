@@ -1,0 +1,8 @@
+# VERA — зависимости прототипа (CPU)
+spacy>=3.8,<3.9
+# русская модель spaCy (ставится отдельно, см. README):
+#   pip install https://github.com/explosion/spacy-models/releases/download/ru_core_news_sm-3.8.0/ru_core_news_sm-3.8.0-py3-none-any.whl
+numpy>=1.26
+scikit-learn>=1.4      # только для обучения классификатора (scripts/), не для инференса
+llama-cpp-python>=0.3  # CPU-колесо: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+huggingface_hub>=0.24  # только для скачивания GGUF-модели
