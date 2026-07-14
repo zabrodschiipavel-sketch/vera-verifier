@@ -27,7 +27,7 @@ train = ["scikit-learn>=1.4"]           # только для scripts/ (обуч
 download = ["huggingface_hub>=0.24"]    # для скачивания GGUF-модели
 
 [project.urls]
-Homepage = "https://github.com/OWNER/vera-verifier"
+Homepage = "https://github.com/zabrodschiipavel-sketch/vera-verifier"
 
 [tool.setuptools.packages.find]
 include = ["vera*"]
